@@ -1,5 +1,7 @@
 # Balcão · Distribuidora Vale do Ipê
 
+**Demonstração no ar:** https://balcao-ia.vercel.app
+
 Demonstração de um balcão digital para uma distribuidora de alimentos e bebidas **fictícia**. Catálogo, clientes, pedidos e histórico de vendas são inventados. Sobre a mesma base de dados, o sistema faz três coisas:
 
 1. **Agente que executa.** Chega uma mensagem de texto com um pedido. O agente identifica cliente, produtos e quantidades e registra o pedido como **pendente**. Uma pessoa aprova ou recusa no painel. Só depois de aprovado o pedido conta como venda.
