@@ -1,0 +1,20 @@
+[
+    {
+        "arquivo":  "pedido-bar-do-tiao.wav",
+        "titulo":  "Bar do Tião",
+        "sha256":  "de44b66007d1c482369f08847806e35e2f6d114c269e68f4e14dbea50437c2e1",
+        "transcricao":  "Oi, aqui é do Bar do Tião. Manda três fardos de refrigerante e dois fardos de água, por favor."
+    },
+    {
+        "arquivo":  "pedido-padaria.wav",
+        "titulo":  "Padaria Pão Quente",
+        "sha256":  "d2175b7ffea7b414d9d7ab61782d33764bdd502d16005be5157631fa44628907",
+        "transcricao":  "Bom dia, é da Padaria Pão Quente. Preciso de dez pacotes de farinha de trigo, quatro de açúcar e duas caixas de leite."
+    },
+    {
+        "arquivo":  "pedido-sao-jorge.wav",
+        "titulo":  "Mercadinho São Jorge",
+        "sha256":  "34ef35af2be27948b02fdff33144ea0d84534ddcc06cf2d3e7f448906d4db0fe",
+        "transcricao":  "Olá, Mercadinho São Jorge falando. Quero cinco pacotes de arroz, oito de feijão e seis cafés."
+    }
+]

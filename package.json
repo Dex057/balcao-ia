@@ -1,0 +1,30 @@
+{
+  "name": "balcao-ia",
+  "version": "1.0.0",
+  "description": "Balcão da distribuidora: pedidos por mensagem e áudio, aprovação e perguntas sobre as vendas (demonstração)",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3104",
+    "build": "next build",
+    "start": "next start -p 3104",
+    "test": "vitest run",
+    "mcp": "tsx mcp/servidor.ts",
+    "testar-real": "tsx scripts/testar-real.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
